@@ -49,11 +49,26 @@ export default function Home() {
 
   return (
     <div className="min-h-screen py-8 px-4 relative overflow-hidden">
-      {/* 배경 구름 장식 */}
-      <div className="fixed top-10 left-5 text-8xl opacity-10 pointer-events-none select-none">☁️</div>
-      <div className="fixed top-40 right-8 text-6xl opacity-10 pointer-events-none select-none">⛅</div>
-      <div className="fixed bottom-20 left-10 text-7xl opacity-10 pointer-events-none select-none">🌤️</div>
-      <div className="fixed bottom-10 right-5 text-5xl opacity-10 pointer-events-none select-none">☁️</div>
+      {/* 왼쪽 구름 */}
+      <div className="fixed top-4 left-2 text-9xl opacity-30 pointer-events-none select-none cloud-float-1">☁️</div>
+      <div className="fixed top-28 left-1 text-8xl opacity-25 pointer-events-none select-none cloud-float-3">⛅</div>
+      <div className="fixed top-56 left-3 text-9xl opacity-25 pointer-events-none select-none cloud-float-2">☁️</div>
+      <div className="fixed top-80 left-0 text-8xl opacity-20 pointer-events-none select-none cloud-float-5">🌤️</div>
+      <div className="fixed top-[26rem] left-2 text-9xl opacity-25 pointer-events-none select-none cloud-float-4">☁️</div>
+      <div className="fixed top-[36rem] left-1 text-8xl opacity-20 pointer-events-none select-none cloud-float-6">⛅</div>
+      <div className="fixed bottom-48 left-3 text-9xl opacity-25 pointer-events-none select-none cloud-float-3">☁️</div>
+      <div className="fixed bottom-20 left-1 text-8xl opacity-25 pointer-events-none select-none cloud-float-7">🌤️</div>
+      <div className="fixed bottom-2 left-2 text-9xl opacity-30 pointer-events-none select-none cloud-float-1">☁️</div>
+      {/* 오른쪽 구름 */}
+      <div className="fixed top-4 right-2 text-9xl opacity-30 pointer-events-none select-none cloud-float-2">☁️</div>
+      <div className="fixed top-28 right-1 text-8xl opacity-25 pointer-events-none select-none cloud-float-4">⛅</div>
+      <div className="fixed top-56 right-3 text-9xl opacity-25 pointer-events-none select-none cloud-float-1">☁️</div>
+      <div className="fixed top-80 right-0 text-8xl opacity-20 pointer-events-none select-none cloud-float-6">🌤️</div>
+      <div className="fixed top-[26rem] right-2 text-9xl opacity-25 pointer-events-none select-none cloud-float-5">☁️</div>
+      <div className="fixed top-[36rem] right-1 text-8xl opacity-20 pointer-events-none select-none cloud-float-3">⛅</div>
+      <div className="fixed bottom-48 right-3 text-9xl opacity-25 pointer-events-none select-none cloud-float-8">☁️</div>
+      <div className="fixed bottom-20 right-1 text-8xl opacity-25 pointer-events-none select-none cloud-float-2">🌤️</div>
+      <div className="fixed bottom-2 right-2 text-9xl opacity-30 pointer-events-none select-none cloud-float-4">☁️</div>
 
       <div className="max-w-2xl mx-auto relative z-10">
         {/* 헤더 */}

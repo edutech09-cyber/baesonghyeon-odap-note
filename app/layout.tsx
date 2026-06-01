@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { Jua } from "next/font/google";
 import "./globals.css";
+
+const jua = Jua({ subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
   title: "배송현의 오답노트",
@@ -13,7 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko" className="h-full">
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className={`${jua.className} min-h-full flex flex-col`}>{children}</body>
     </html>
   );
 }

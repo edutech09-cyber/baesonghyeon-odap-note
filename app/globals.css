@@ -12,7 +12,7 @@
 body {
   background: linear-gradient(135deg, #e0f7fa 0%, #b3e5fc 50%, #e1f5fe 100%);
   min-height: 100vh;
-  font-family: 'Segoe UI', 'Malgun Gothic', sans-serif;
+  font-family: inherit;
   color: var(--text-dark);
 }
 
@@ -123,6 +123,26 @@ body {
   0%, 100% { transform: translateY(0px); }
   50% { transform: translateY(-20px); }
 }
+
+@keyframes float2 {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  33% { transform: translateY(-15px) translateX(8px); }
+  66% { transform: translateY(-8px) translateX(-5px); }
+}
+
+@keyframes float3 {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-25px) translateX(10px); }
+}
+
+.cloud-float-1 { animation: float 6s ease-in-out infinite; }
+.cloud-float-2 { animation: float2 8s ease-in-out infinite; }
+.cloud-float-3 { animation: float3 5s ease-in-out infinite; }
+.cloud-float-4 { animation: float 7s ease-in-out infinite 1s; }
+.cloud-float-5 { animation: float2 9s ease-in-out infinite 2s; }
+.cloud-float-6 { animation: float3 6s ease-in-out infinite 3s; }
+.cloud-float-7 { animation: float 10s ease-in-out infinite 0.5s; }
+.cloud-float-8 { animation: float2 7s ease-in-out infinite 1.5s; }
 
 @keyframes spin-slow {
   from { transform: rotate(0deg); }
